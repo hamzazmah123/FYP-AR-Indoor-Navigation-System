@@ -1,0 +1,26 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+UserSettings/
+MemoryCaptures/
+*.csproj
+*.sln
+*.userprefs
+
+# OS
+.DS_Store
+
+# Unity packages lock / cache
+/Packages/packages-lock.json
+/Library/PackageCache/
+
+# Do not ignore meta files
+!/[Aa]ssets/**/*.meta
+!/[Pp]roject[Ss]ettings/**/*.meta
+
+# Exclude local settings and build artefacts
+/Assets/StreamingAssets/*.apk
+/Assets/StreamingAssets/*.aab

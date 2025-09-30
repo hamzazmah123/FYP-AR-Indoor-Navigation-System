@@ -1,0 +1,5 @@
+F:/Spring 2025/fyp p/Eval/hamza fpy a search 16 aug/AR Indoor Navigation/.utmp/RelWithDebInfo/86ioo2j3/arm64-v8a/CMakeFiles/edit_cache.dir
+F:/Spring 2025/fyp p/Eval/hamza fpy a search 16 aug/AR Indoor Navigation/.utmp/RelWithDebInfo/86ioo2j3/arm64-v8a/CMakeFiles/rebuild_cache.dir
+F:/Spring 2025/fyp p/Eval/hamza fpy a search 16 aug/AR Indoor Navigation/.utmp/RelWithDebInfo/86ioo2j3/arm64-v8a/GameActivity/CMakeFiles/game.dir
+F:/Spring 2025/fyp p/Eval/hamza fpy a search 16 aug/AR Indoor Navigation/.utmp/RelWithDebInfo/86ioo2j3/arm64-v8a/GameActivity/CMakeFiles/edit_cache.dir
+F:/Spring 2025/fyp p/Eval/hamza fpy a search 16 aug/AR Indoor Navigation/.utmp/RelWithDebInfo/86ioo2j3/arm64-v8a/GameActivity/CMakeFiles/rebuild_cache.dir
